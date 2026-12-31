@@ -1,6 +1,6 @@
 > **Note:** To access all shared projects, get information about environment setup, and view other guides, please visit [Explore-In-HMOS Index](https://github.com/Explore-In-HMOS/hmos-index).
 >
-> **Catalog:** See this project with related samples on the [catalog website](https://explore-in-hmos.github.io/projects/trip-split/), or [browse all samples](https://explore-in-hmos.github.io/).
+> **Catalog:** See this project with related samples on the [catalog website](https://explore-in-hmos.github.io/projects/trip-split/), or [browse all samples](https://explore-in-hmos.github.io/). New here? Read the [introduction article](https://medium.com/huawei-developers/600-open-source-samples-for-building-harmonyos-apps-24bbb370caf6).
 
 # Trip Split
 Trip split is an wearable application that can split expenses among people. Create trips, add members, log payments, and automatically calculate how much each person paid vs. spent. Supports multiple currencies and generates a clear settlement summary so everyone knows who owes who.
